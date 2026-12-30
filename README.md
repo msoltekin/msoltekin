@@ -2,11 +2,11 @@
 
 | Frontend | Design & Architecture | Microservices | Algorithms | Python
 | -------- | -------- | -------- | -------- | -------- | 
-| ... | ... | ... | 1. [fast-tree](https://github.com/msoltekin/FastTree) | 1. [python-workshop](https://github.com/msoltekin/Python)
+| ... | ... | ... | 1. [fast-tree](https://github.com/msoltekin/FastTree) | ...
 
 | Azure Cloud | CI/CD | IAC | Security | Cost Optimization | Prompt Engineering | AI Engineering | Azure Open AI |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| ... | ... | ... | ... | ... | ... | 1. [AI Engineering Bootcamp](https://github.com/msoltekin/AIEngineeringBootcamp) | ... |
+| ... | ... | ... | ... | ... | ... | ... | ... |
 
 
 ---
